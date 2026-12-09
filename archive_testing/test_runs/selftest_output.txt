@@ -1,0 +1,78 @@
+==============================================
+  Adaptive Quiz Generator (custom Max Heap)
+==============================================
+Loaded 1 topic(s), 3 subtopic(s) and 72 questions.
+
+=== Main menu ===
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: 
+=== Self-tests (local data only: your records are not touched) ===
+
+[1] Stage 4 example: Graphs Easy 3/3, Medium 1/3, Hard 0/3
+  PASS  Easy priority   expected: 0.00   actual: 0.00
+  PASS  Medium priority   expected: 66.67   actual: 66.67
+  PASS  Hard priority   expected: 100.00   actual: 100.00
+  PASS  Overall priority   expected: 55.56   actual: 55.56
+
+[2] Rolling window
+  PASS  after 1/3   expected: 66.67   actual: 66.67
+  PASS  after 1/3 then 3/3 (4/6 correct)   expected: 33.33   actual: 33.33
+  PASS  after adding 0/2 (oldest dropped)   expected: 40.00   actual: 40.00
+  PASS  slot [0] correct (previous quiz)   expected: 3   actual: 3
+  PASS  slot [1] attempted (latest quiz)   expected: 2   actual: 2
+  PASS  after a 0-attempt result   expected: 40.00   actual: 40.00
+  PASS  history count stays   expected: 2   actual: 2
+
+[3] Unassessed data
+  PASS  overall with Hard unassessed (not 16.67)   expected: 25.00   actual: 25.00
+  PASS  Hard stays unassessed   expected: false   actual: false
+  PASS  Hard priority is NOT_ASSESSED, not 0   expected: -1.00   actual: -1.00
+  PASS  subtopic with no data is unassessed   expected: false   actual: false
+  PASS  its overall priority is NOT_ASSESSED   expected: -1.00   actual: -1.00
+
+[4] Tie at 33.33: the smaller ID is the root
+  PASS  root ID (inserted 2 then 0)   expected: 0   actual: 0
+  PASS  root ID (inserted 0 then 2)   expected: 0   actual: 0
+
+[5] Heap validity and extraction order
+  PASS  valid after every insert   expected: true   actual: true
+  PASS  valid after every extraction   expected: true   actual: true
+  PASS  extraction order is descending   expected: 90.00 75.00 75.00 55.56 33.33 20.00 10.00 0.00   actual: 90.00 75.00 75.00 55.56 33.33 20.00 10.00 0.00
+  PASS  extract from empty heap fails safely   expected: false   actual: false
+
+[6] Bottom-up buildHeap
+  PASS  unsorted array is NOT a valid heap   expected: false   actual: false
+  PASS  valid after buildHeap   expected: true   actual: true
+  PASS  root is the maximum   expected: 99.00   actual: 99.00
+
+[7] Difficulty ordering
+  PASS  E=50 M=50 H=100   expected: Hard,Easy,Medium   actual: Hard,Easy,Medium
+  PASS  all equal: tie order   expected: Easy,Medium,Hard   actual: Easy,Medium,Hard
+  PASS  unassessed Hard ranks first   expected: Hard,Medium,Easy   actual: Hard,Medium,Easy
+  PASS  all unassessed: tie order   expected: Easy,Medium,Hard   actual: Easy,Medium,Hard
+
+[8] Allocation of 5 questions
+  PASS  available {5,5,5}   expected: total 5 (3/1/1)   actual: total 5 (3/1/1)
+  PASS  available {2,5,5}   expected: total 5 (2/2/1)   actual: total 5 (2/2/1)
+  PASS  available {3,1,0}   expected: total 4 (3/1/0)   actual: total 4 (3/1/0)
+  PASS  available {0,0,0}   expected: total 0 (0/0/0)   actual: total 0 (0/0/0)
+
+=== 33 of 33 checks passed: ALL PASSED ===
+
+=== Main menu ===
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: Goodbye!

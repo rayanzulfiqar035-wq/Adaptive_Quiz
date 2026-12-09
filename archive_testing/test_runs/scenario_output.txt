@@ -1,0 +1,1191 @@
+==============================================
+  Adaptive Quiz Generator (custom Max Heap)
+==============================================
+Loaded 1 topic(s), 3 subtopic(s) and 72 questions.
+
+=== Main menu ===
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: 
+=== Test mode settings (currently OFF) ===
+1. Turn test mode on/off
+2. Set the pattern for one subtopic
+3. Show all patterns
+4. Preset: weak in Graphs
+5. Preset: everything correct
+6. Preset: Trees and Hashing equal
+0. Back
+Choose: Test mode is now ON.
+
+=== Test mode settings (currently ON) ===
+1. Turn test mode on/off
+2. Set the pattern for one subtopic
+3. Show all patterns
+4. Preset: weak in Graphs
+5. Preset: everything correct
+6. Preset: Trees and Hashing equal
+0. Back
+Choose: Preset applied: weak in Graphs.
+
+=== Test mode settings (currently ON) ===
+1. Turn test mode on/off
+2. Set the pattern for one subtopic
+3. Show all patterns
+4. Preset: weak in Graphs
+5. Preset: everything correct
+6. Preset: Trees and Hashing equal
+0. Back
+Choose: 
+=== Main menu ===
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: 
+Available topics:
+  1. Data Structures
+Choose a topic: 
+Topic selected: Data Structures
+  Trees: 24 questions (Easy 8, Medium 8, Hard 8)
+  Graphs: 24 questions (Easy 8, Medium 8, Hard 8)
+  Hashing: 24 questions (Easy 8, Medium 8, Hard 8)
+No performance records yet: a diagnostic quiz will be given first.
+[Test mode is ON: answers are chosen automatically.]
+
+--- Diagnostic quiz ---
+Diagnostic quiz generated: 27 question(s).
+
+Question 1 of 27 [Trees - Easy]
+What is the topmost node of a tree called?
+  A) Leaf
+  B) Root
+  C) Parent
+  D) Edge
+Your answer: B [test mode]
+
+Question 2 of 27 [Trees - Easy]
+A node with no children is called a:
+  A) Root
+  B) Internal node
+  C) Leaf
+  D) Sibling
+Your answer: C [test mode]
+
+Question 3 of 27 [Trees - Easy]
+How many children can a node of a binary tree have at most?
+  A) 2
+  B) 3
+  C) 4
+  D) Any number
+Your answer: A [test mode]
+
+Question 4 of 27 [Trees - Medium]
+What is the maximum number of nodes in a binary tree of height h (a single root has height 0)?
+  A) 2^(h+1) - 1
+  B) 2^h
+  C) 2h + 1
+  D) h^2
+Your answer: A [test mode]
+
+Question 5 of 27 [Trees - Medium]
+What is the worst-case time to search a BST with n nodes that has degenerated into a chain?
+  A) O(1)
+  B) O(n)
+  C) O(log n)
+  D) O(n log n)
+Your answer: B [test mode]
+
+Question 6 of 27 [Trees - Medium]
+Which BST deletion case needs the inorder successor (or predecessor)?
+  A) Deleting a leaf
+  B) Deleting a node with one child
+  C) Deleting the only node
+  D) Deleting a node with two children
+Your answer: D [test mode]
+
+Question 7 of 27 [Trees - Hard]
+Keys 40, 20, 60, 10, 30, 50, 70 are inserted in this order into an empty BST. What is the preorder traversal?
+  A) 10 20 30 40 50 60 70
+  B) 40 20 60 10 30 50 70
+  C) 40 20 10 30 60 50 70
+  D) 10 30 20 50 70 60 40
+Your answer: C [test mode]
+
+Question 8 of 27 [Trees - Hard]
+Keys 10, 20, 30 are inserted in this order into an empty AVL tree. Which rotation restores balance, and which key becomes the root?
+  A) Right rotation; 10 is the root
+  B) Left rotation; 20 is the root
+  C) Left-Right rotation; 30 is the root
+  D) No rotation is needed
+Your answer: B [test mode]
+
+Question 9 of 27 [Trees - Hard]
+Keys 15, 10, 20, 8, 12, 25, 30 are inserted in this order into an empty BST. What is its height, counted in edges?
+  A) 2
+  B) 4
+  C) 5
+  D) 3
+Your answer: D [test mode]
+
+Question 10 of 27 [Graphs - Easy]
+A graph is made up of:
+  A) Only nodes
+  B) Vertices and edges
+  C) Only edges
+  D) Rows and columns
+Your answer: B [test mode]
+
+Question 11 of 27 [Graphs - Easy]
+In an undirected graph, the degree of a vertex is:
+  A) The number of edges connected to it
+  B) The number of vertices in the graph
+  C) The number of cycles through it
+  D) The length of the longest path
+Your answer: A [test mode]
+
+Question 12 of 27 [Graphs - Easy]
+Which data structure does Breadth-First Search (BFS) use?
+  A) Stack
+  B) Heap
+  C) Queue
+  D) Hash table
+Your answer: C [test mode]
+
+Question 13 of 27 [Graphs - Medium]
+A connected undirected graph with V vertices is a tree exactly when it has how many edges?
+  A) V
+  B) V + 1
+  C) V - 1
+  D) V / 2
+Your answer: C [test mode]
+
+Question 14 of 27 [Graphs - Medium]
+What is the time complexity of BFS on a graph stored as adjacency lists?
+  A) O(V + E)
+  B) O(V^2)
+  C) O(E^2)
+  D) O(V log E)
+Your answer: B [test mode]
+
+Question 15 of 27 [Graphs - Medium]
+Which algorithm finds shortest paths from one source in a graph with non-negative edge weights?
+  A) Kruskal's algorithm
+  B) Dijkstra's algorithm
+  C) Prim's algorithm
+  D) Topological sort
+Your answer: B [test mode]
+
+Question 16 of 27 [Graphs - Hard]
+An undirected graph has edges 0-1, 0-2, 1-3, 2-3 and 3-4. BFS starts at 0 and visits neighbours in ascending order. What is the visiting order?
+  A) 0 1 3 2 4
+  B) 0 2 1 3 4
+  C) 0 1 2 3 4
+  D) 0 3 1 2 4
+Your answer: D [test mode]
+
+Question 17 of 27 [Graphs - Hard]
+For the same graph (edges 0-1, 0-2, 1-3, 2-3, 3-4), what is the order of a recursive DFS from 0, neighbours in ascending order?
+  A) 0 1 2 3 4
+  B) 0 2 3 1 4
+  C) 0 1 3 4 2
+  D) 0 1 3 2 4
+Your answer: A [test mode]
+
+Question 18 of 27 [Graphs - Hard]
+How many edges does a complete undirected graph with 5 vertices have?
+  A) 10
+  B) 20
+  C) 5
+  D) 25
+Your answer: B [test mode]
+
+Question 19 of 27 [Hashing - Easy]
+A hash function maps:
+  A) A key to a position in the table
+  B) A position to its key
+  C) Two keys to one value
+  D) A table to a list
+Your answer: A [test mode]
+
+Question 20 of 27 [Hashing - Easy]
+When two different keys hash to the same index, it is called a:
+  A) Overflow
+  B) Underflow
+  C) Collision
+  D) Traversal
+Your answer: C [test mode]
+
+Question 21 of 27 [Hashing - Easy]
+What is the average-case time to search a well-designed hash table?
+  A) O(n)
+  B) O(1)
+  C) O(log n)
+  D) O(n^2)
+Your answer: B [test mode]
+
+Question 22 of 27 [Hashing - Medium]
+Table size 10, hash = k mod 10, linear probing. Keys 15 and then 25 are inserted into an empty table. Which slot does 25 take?
+  A) 5
+  B) 6
+  C) 7
+  D) 0
+Your answer: B [test mode]
+
+Question 23 of 27 [Hashing - Medium]
+Which problem is linear probing known for?
+  A) Dangling pointers
+  B) Stack overflow
+  C) Primary clustering
+  D) Cache coherence
+Your answer: C [test mode]
+
+Question 24 of 27 [Hashing - Medium]
+With chaining and load factor alpha, the expected time of an unsuccessful search is:
+  A) O(alpha^2)
+  B) O(1 + alpha)
+  C) O(log alpha)
+  D) O(n) always
+Your answer: B [test mode]
+
+Question 25 of 27 [Hashing - Hard]
+Table size 7, hash = k mod 7, linear probing. Keys 10, 17, 24 and 3 are inserted in this order. Which slot holds key 3?
+  A) 3
+  B) 4
+  C) 5
+  D) 6
+Your answer: D [test mode]
+
+Question 26 of 27 [Hashing - Hard]
+Table size 11, hash = k mod 11, quadratic probing with (h + i^2) mod 11. Keys 22, 33 and 44 are inserted in this order. Which slot holds 44?
+  A) 1
+  B) 2
+  C) 4
+  D) 3
+Your answer: D [test mode]
+
+Question 27 of 27 [Hashing - Hard]
+Table size 7, h1(k) = k mod 7, h2(k) = 5 - (k mod 5), double hashing. Keys 8 and then 15 are inserted into an empty table. Which slot does 15 take?
+  A) 2
+  B) 6
+  C) 5
+  D) 1
+Your answer: B [test mode]
+
+=== Quiz results ===
+Q1: Correct
+Q2: Correct
+Q3: Correct
+Q4: Correct
+Q5: Correct
+Q6: Correct
+Q7: Correct
+Q8: Correct
+Q9: Correct
+Q10: Correct
+Q11: Correct
+Q12: Correct
+Q13: Correct
+Q14: Incorrect (correct answer: A)
+Q15: Correct
+Q16: Incorrect (correct answer: C)
+Q17: Incorrect (correct answer: D)
+Q18: Incorrect (correct answer: A)
+Q19: Correct
+Q20: Correct
+Q21: Correct
+Q22: Correct
+Q23: Correct
+Q24: Correct
+Q25: Correct
+Q26: Incorrect (correct answer: C)
+Q27: Correct
+
+Correct: 22   Incorrect: 5   Score: 81.48%
+[Heap check after inserting Trees: VALID, size 1]
+[Heap check after inserting Graphs: VALID, size 2]
+[Heap check after inserting Hashing: VALID, size 3]
+
+=== Performance report: Data Structures ===
+Subtopic  Level   Prev C/A  Latest C/A Window  History   Priority
+----------------------------------------------------------------------
+Trees     Easy    -         3/3        1/2     3/3       0.00
+          Medium  -         3/3        1/2     3/3       0.00
+          Hard    -         3/3        1/2     3/3       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+Graphs    Easy    -         3/3        1/2     3/3       0.00
+          Medium  -         2/3        1/2     2/3       33.33
+          Hard    -         0/3        1/2     0/3       100.00
+          Overall priority: 44.44
+----------------------------------------------------------------------
+Hashing   Easy    -         3/3        1/2     3/3       0.00
+          Medium  -         3/3        1/2     3/3       0.00
+          Hard    -         2/3        1/2     2/3       33.33
+          Overall priority: 11.11
+----------------------------------------------------------------------
+
+=== Max Heap (size 3) ===
+Index  ID   Subtopic    Priority  Parent  Left  Right
+0      1    Graphs      44.44     -       1     2
+1      0    Trees       0.00      0       -     -
+2      2    Hashing     11.11     0       -     -
+
+Tree view:
+  Level 0: [Graphs 44.44] 
+  Level 1: [Trees 0.00] [Hashing 11.11] 
+Root (weakest subtopic): Graphs
+Max-heap property holds: yes
+
+=== Main menu ===  [Topic: Data Structures]
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: 
+=== Test mode settings (currently ON) ===
+1. Turn test mode on/off
+2. Set the pattern for one subtopic
+3. Show all patterns
+4. Preset: weak in Graphs
+5. Preset: everything correct
+6. Preset: Trees and Hashing equal
+0. Back
+Choose: Preset applied: everything correct.
+
+=== Test mode settings (currently ON) ===
+1. Turn test mode on/off
+2. Set the pattern for one subtopic
+3. Show all patterns
+4. Preset: weak in Graphs
+5. Preset: everything correct
+6. Preset: Trees and Hashing equal
+0. Back
+Choose: 
+=== Main menu ===  [Topic: Data Structures]
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: [Test mode is ON: answers are chosen automatically.]
+
+--- Adaptive quiz ---
+[Heap check after extraction: VALID, size 2]
+Next weakest subtopic: Graphs (priority 44.44)
+Plan for Graphs: Hard(100.00) x3, Medium(33.33) x1, Easy(0.00) x1
+[Heap check after extraction: VALID, size 1]
+Next weakest subtopic: Hashing (priority 11.11)
+Plan for Hashing: Hard(33.33) x3, Easy(0.00) x1, Medium(0.00) x1
+Adaptive quiz generated: 10 question(s) from 2 subtopic(s).
+
+Question 1 of 10 [Graphs - Hard]
+A weighted undirected graph has edges A-B (4), A-C (1), B-C (2), B-D (5) and C-D (3). What is the shortest distance from A to B?
+  A) 4
+  B) 3
+  C) 2
+  D) 5
+Your answer: B [test mode]
+
+Question 2 of 10 [Graphs - Hard]
+For the same weighted graph (A-B 4, A-C 1, B-C 2, B-D 5, C-D 3), what is the total weight of a minimum spanning tree?
+  A) 5
+  B) 7
+  C) 8
+  D) 6
+Your answer: D [test mode]
+
+Question 3 of 10 [Graphs - Hard]
+How many entries does the adjacency matrix of a graph with 50 vertices contain?
+  A) 50
+  B) 2500
+  C) 1250
+  D) 100
+Your answer: B [test mode]
+
+Question 4 of 10 [Graphs - Medium]
+A topological ordering exists only for:
+  A) Undirected graphs only
+  B) Graphs that contain cycles
+  C) Complete graphs
+  D) Directed acyclic graphs
+Your answer: D [test mode]
+
+Question 5 of 10 [Graphs - Easy]
+Which data structure does iterative Depth-First Search (DFS) use?
+  A) Queue
+  B) Heap
+  C) Hash table
+  D) Stack
+Your answer: D [test mode]
+
+Question 6 of 10 [Hashing - Hard]
+Table size 5, hash = k mod 5, chaining. Keys 12, 22, 7, 17 and 3 are inserted. How many keys are in the longest chain?
+  A) 4
+  B) 3
+  C) 2
+  D) 5
+Your answer: A [test mode]
+
+Question 7 of 10 [Hashing - Hard]
+A table of size 8 doubles as soon as its load factor exceeds 0.5. Which insertion triggers the resize?
+  A) The 4th
+  B) The 5th
+  C) The 6th
+  D) The 8th
+Your answer: B [test mode]
+
+Question 8 of 10 [Hashing - Hard]
+Table size 10, hash = k mod 10, linear probing. Slots 5, 6 and 7 hold keys 15, 25 and 35; every other slot is empty. How many slots are examined when searching for the absent key 45?
+  A) 1
+  B) 3
+  C) 4
+  D) 5
+Your answer: C [test mode]
+
+Question 9 of 10 [Hashing - Easy]
+Chaining resolves collisions by:
+  A) Deleting the old key
+  B) Storing colliding keys in a linked list at the same index
+  C) Ignoring the new key
+  D) Sorting the table
+Your answer: B [test mode]
+
+Question 10 of 10 [Hashing - Medium]
+Why is a prime number often chosen as the table size?
+  A) It reduces clustering when keys follow a pattern
+  B) It makes the table smaller
+  C) It removes the need for a hash function
+  D) It guarantees no collisions
+Your answer: A [test mode]
+
+=== Quiz results ===
+Q1: Correct
+Q2: Correct
+Q3: Correct
+Q4: Correct
+Q5: Correct
+Q6: Correct
+Q7: Correct
+Q8: Correct
+Q9: Correct
+Q10: Correct
+
+Correct: 10   Incorrect: 0   Score: 100.00%
+[Heap check after rebuild: VALID, size 3]
+
+=== Performance report: Data Structures ===
+Subtopic  Level   Prev C/A  Latest C/A Window  History   Priority
+----------------------------------------------------------------------
+Trees     Easy    -         3/3        1/2     3/3       0.00
+          Medium  -         3/3        1/2     3/3       0.00
+          Hard    -         3/3        1/2     3/3       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+Graphs    Easy    3/3       1/1        2/2     4/4       0.00
+          Medium  2/3       1/1        2/2     3/4       25.00
+          Hard    0/3       3/3        2/2     3/6       50.00
+          Overall priority: 25.00
+----------------------------------------------------------------------
+Hashing   Easy    3/3       1/1        2/2     4/4       0.00
+          Medium  3/3       1/1        2/2     4/4       0.00
+          Hard    2/3       3/3        2/2     5/6       16.67
+          Overall priority: 5.56
+----------------------------------------------------------------------
+
+=== Max Heap (size 3) ===
+Index  ID   Subtopic    Priority  Parent  Left  Right
+0      1    Graphs      25.00     -       1     2
+1      0    Trees       0.00      0       -     -
+2      2    Hashing     5.56      0       -     -
+
+Tree view:
+  Level 0: [Graphs 25.00] 
+  Level 1: [Trees 0.00] [Hashing 5.56] 
+Root (weakest subtopic): Graphs
+Max-heap property holds: yes
+
+=== Main menu ===  [Topic: Data Structures]
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: [Test mode is ON: answers are chosen automatically.]
+
+--- Adaptive quiz ---
+[Heap check after extraction: VALID, size 2]
+Next weakest subtopic: Graphs (priority 25.00)
+Plan for Graphs: Hard(50.00) x2, Medium(25.00) x2, Easy(0.00) x1
+  Note: Hard has only 2 unattempted question(s) (target 3).
+[Heap check after extraction: VALID, size 1]
+Next weakest subtopic: Hashing (priority 5.56)
+Plan for Hashing: Hard(16.67) x2, Easy(0.00) x2, Medium(0.00) x1
+  Note: Hard has only 2 unattempted question(s) (target 3).
+Adaptive quiz generated: 10 question(s) from 2 subtopic(s).
+
+Question 1 of 10 [Graphs - Hard]
+A directed graph has edges 1->2, 1->3, 2->4, 3->4 and 4->5. Which is a valid topological order?
+  A) 1 3 2 4 5
+  B) 1 2 4 3 5
+  C) 2 1 3 4 5
+  D) 1 2 3 5 4
+Your answer: A [test mode]
+
+Question 2 of 10 [Graphs - Hard]
+How many edges does a spanning tree of a connected graph with 12 vertices have?
+  A) 10
+  B) 12
+  C) 11
+  D) 13
+Your answer: C [test mode]
+
+Question 3 of 10 [Graphs - Medium]
+How much space does an adjacency-list representation need for a graph with V vertices and E edges?
+  A) O(V^2)
+  B) O(E^2)
+  C) O(V + E)
+  D) O(V * E)
+Your answer: C [test mode]
+
+Question 4 of 10 [Graphs - Medium]
+Kruskal's algorithm produces:
+  A) A shortest-path tree
+  B) A topological order
+  C) Strongly connected components
+  D) A minimum spanning tree
+Your answer: D [test mode]
+
+Question 5 of 10 [Graphs - Easy]
+A graph whose edges have a direction is called:
+  A) Undirected
+  B) Complete
+  C) Directed
+  D) Acyclic
+Your answer: C [test mode]
+
+Question 6 of 10 [Hashing - Hard]
+Quadratic probing with (h + i^2) mod 13 and h = 3. What are the probe positions for i = 0, 1, 2, 3?
+  A) 3, 4, 7, 12
+  B) 3, 4, 5, 6
+  C) 3, 5, 9, 15
+  D) 3, 4, 8, 14
+Your answer: A [test mode]
+
+Question 7 of 10 [Hashing - Hard]
+Table size 10, hash = k mod 10, chaining with insertion at the head of each list. Keys 4, 14 and 24 are inserted in this order. How does the list at index 4 read from head to tail?
+  A) 4 -> 14 -> 24
+  B) 14 -> 4 -> 24
+  C) 24 -> 4 -> 14
+  D) 24 -> 14 -> 4
+Your answer: D [test mode]
+
+Question 8 of 10 [Hashing - Easy]
+A simple hash function for an integer key k and table size m is:
+  A) k * m
+  B) k + m
+  C) k / m
+  D) k mod m
+Your answer: D [test mode]
+
+Question 9 of 10 [Hashing - Easy]
+The load factor of a hash table is:
+  A) The number of stored keys divided by the table size
+  B) The table size divided by the number of stored keys
+  C) The number of collisions
+  D) The table size minus the number of keys
+Your answer: A [test mode]
+
+Question 10 of 10 [Hashing - Medium]
+In open addressing, why can simply emptying a deleted key's slot cause problems?
+  A) The hash value changes
+  B) The table shrinks
+  C) The load factor doubles
+  D) A later search may stop at the empty slot and miss keys
+Your answer: D [test mode]
+
+=== Quiz results ===
+Q1: Correct
+Q2: Correct
+Q3: Correct
+Q4: Correct
+Q5: Correct
+Q6: Correct
+Q7: Correct
+Q8: Correct
+Q9: Correct
+Q10: Correct
+
+Correct: 10   Incorrect: 0   Score: 100.00%
+[Heap check after rebuild: VALID, size 3]
+
+=== Performance report: Data Structures ===
+Subtopic  Level   Prev C/A  Latest C/A Window  History   Priority
+----------------------------------------------------------------------
+Trees     Easy    -         3/3        1/2     3/3       0.00
+          Medium  -         3/3        1/2     3/3       0.00
+          Hard    -         3/3        1/2     3/3       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+Graphs    Easy    1/1       1/1        2/2     2/2       0.00
+          Medium  1/1       2/2        2/2     3/3       0.00
+          Hard    3/3       2/2        2/2     5/5       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+Hashing   Easy    1/1       2/2        2/2     3/3       0.00
+          Medium  1/1       1/1        2/2     2/2       0.00
+          Hard    3/3       2/2        2/2     5/5       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+
+=== Max Heap (size 3) ===
+Index  ID   Subtopic    Priority  Parent  Left  Right
+0      0    Trees       0.00      -       1     2
+1      1    Graphs      0.00      0       -     -
+2      2    Hashing     0.00      0       -     -
+
+Tree view:
+  Level 0: [Trees 0.00] 
+  Level 1: [Graphs 0.00] [Hashing 0.00] 
+Root (weakest subtopic): Trees
+Max-heap property holds: yes
+
+=== Main menu ===  [Topic: Data Structures]
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: [Test mode is ON: answers are chosen automatically.]
+
+--- Adaptive quiz ---
+[Heap check after extraction: VALID, size 2]
+Next weakest subtopic: Trees (priority 0.00)
+Plan for Trees: Easy(0.00) x3, Medium(0.00) x1, Hard(0.00) x1
+[Heap check after extraction: VALID, size 1]
+Next weakest subtopic: Graphs (priority 0.00)
+Plan for Graphs: Easy(0.00) x3, Medium(0.00) x2
+  Note: Hard has only 0 unattempted question(s) (target 1).
+Adaptive quiz generated: 10 question(s) from 2 subtopic(s).
+
+Question 1 of 10 [Trees - Easy]
+Which traversal visits nodes in the order Left, Root, Right?
+  A) Preorder
+  B) Postorder
+  C) Level-order
+  D) Inorder
+Your answer: D [test mode]
+
+Question 2 of 10 [Trees - Easy]
+Inorder traversal of a Binary Search Tree gives the keys in:
+  A) Random order
+  B) Sorted ascending order
+  C) Reverse insertion order
+  D) Level order
+Your answer: B [test mode]
+
+Question 3 of 10 [Trees - Easy]
+In a BST, every key in the left subtree of a node is ___ the node's key.
+  A) Equal to
+  B) Greater than
+  C) Less than
+  D) Unrelated to
+Your answer: C [test mode]
+
+Question 4 of 10 [Trees - Medium]
+Which balance factors are allowed in an AVL tree?
+  A) Any integer
+  B) -1, 0 or +1
+  C) 0 only
+  D) 0, 1 or 2
+Your answer: B [test mode]
+
+Question 5 of 10 [Trees - Hard]
+Preorder is A B D E C F and inorder is D B E A F C. What is the postorder traversal?
+  A) D B E F C A
+  B) D E B F C A
+  C) D E B C F A
+  D) F D E B C A
+Your answer: B [test mode]
+
+Question 6 of 10 [Graphs - Easy]
+An adjacency matrix for a graph with V vertices has size:
+  A) V x V
+  B) V x E
+  C) E x E
+  D) V + E
+Your answer: A [test mode]
+
+Question 7 of 10 [Graphs - Easy]
+A path that starts and ends at the same vertex is called a:
+  A) Tree
+  B) Leaf
+  C) Matching
+  D) Cycle
+Your answer: D [test mode]
+
+Question 8 of 10 [Graphs - Easy]
+A graph in which every pair of vertices is joined by an edge is a:
+  A) Sparse graph
+  B) Complete graph
+  C) Directed graph
+  D) Weighted graph
+Your answer: B [test mode]
+
+Question 9 of 10 [Graphs - Medium]
+Which traversal can be used to check whether an undirected graph is connected?
+  A) Either BFS or DFS
+  B) Only BFS
+  C) Only DFS
+  D) Neither
+Your answer: A [test mode]
+
+Question 10 of 10 [Graphs - Medium]
+A DFS on a directed graph meets a back edge. What does this show?
+  A) The graph is a tree
+  B) The graph contains a cycle
+  C) The graph is bipartite
+  D) The graph is complete
+Your answer: B [test mode]
+
+=== Quiz results ===
+Q1: Correct
+Q2: Correct
+Q3: Correct
+Q4: Correct
+Q5: Correct
+Q6: Correct
+Q7: Correct
+Q8: Correct
+Q9: Correct
+Q10: Correct
+
+Correct: 10   Incorrect: 0   Score: 100.00%
+[Heap check after rebuild: VALID, size 3]
+
+=== Performance report: Data Structures ===
+Subtopic  Level   Prev C/A  Latest C/A Window  History   Priority
+----------------------------------------------------------------------
+Trees     Easy    3/3       3/3        2/2     6/6       0.00
+          Medium  3/3       1/1        2/2     4/4       0.00
+          Hard    3/3       1/1        2/2     4/4       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+Graphs    Easy    1/1       3/3        2/2     4/4       0.00
+          Medium  2/2       2/2        2/2     4/4       0.00
+          Hard    3/3       2/2        2/2     5/5       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+Hashing   Easy    1/1       2/2        2/2     3/3       0.00
+          Medium  1/1       1/1        2/2     2/2       0.00
+          Hard    3/3       2/2        2/2     5/5       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+
+=== Max Heap (size 3) ===
+Index  ID   Subtopic    Priority  Parent  Left  Right
+0      0    Trees       0.00      -       1     2
+1      1    Graphs      0.00      0       -     -
+2      2    Hashing     0.00      0       -     -
+
+Tree view:
+  Level 0: [Trees 0.00] 
+  Level 1: [Graphs 0.00] [Hashing 0.00] 
+Root (weakest subtopic): Trees
+Max-heap property holds: yes
+
+=== Main menu ===  [Topic: Data Structures]
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: [Test mode is ON: answers are chosen automatically.]
+
+--- Adaptive quiz ---
+[Heap check after extraction: VALID, size 2]
+Next weakest subtopic: Trees (priority 0.00)
+Plan for Trees: Easy(0.00) x2, Medium(0.00) x2, Hard(0.00) x1
+  Note: Easy has only 2 unattempted question(s) (target 3).
+[Heap check after extraction: VALID, size 1]
+Next weakest subtopic: Graphs (priority 0.00)
+Graphs has no unattempted questions left and was skipped.
+[Heap check after extraction: VALID, size 0]
+Next weakest subtopic: Hashing (priority 0.00)
+Plan for Hashing: Easy(0.00) x2, Medium(0.00) x3
+  Note: Easy has only 2 unattempted question(s) (target 3).
+  Note: Hard has only 0 unattempted question(s) (target 1).
+Adaptive quiz generated: 10 question(s) from 2 subtopic(s).
+
+Question 1 of 10 [Trees - Easy]
+Which traversal uses a queue to visit nodes level by level?
+  A) Level-order
+  B) Inorder
+  C) Preorder
+  D) Postorder
+Your answer: A [test mode]
+
+Question 2 of 10 [Trees - Easy]
+Two nodes that share the same parent are called:
+  A) Cousins
+  B) Ancestors
+  C) Descendants
+  D) Siblings
+Your answer: D [test mode]
+
+Question 3 of 10 [Trees - Medium]
+Which pair of traversal sequences is enough to rebuild a binary tree uniquely?
+  A) Preorder and Postorder only
+  B) Level-order alone
+  C) Postorder alone
+  D) Inorder and Preorder
+Your answer: D [test mode]
+
+Question 4 of 10 [Trees - Medium]
+A complete binary tree is stored in an array with the root at index 0. Where is the left child of index i?
+  A) i + 1
+  B) 2i
+  C) 2i + 1
+  D) 2i + 2
+Your answer: C [test mode]
+
+Question 5 of 10 [Trees - Hard]
+How many leaf nodes does a complete binary tree with 20 nodes have?
+  A) 10
+  B) 9
+  C) 11
+  D) 12
+Your answer: A [test mode]
+
+Question 6 of 10 [Hashing - Easy]
+Linear probing resolves a collision by:
+  A) Using a linked list
+  B) Using a second hash function
+  C) Doubling the table
+  D) Checking the following slots one by one
+Your answer: D [test mode]
+
+Question 7 of 10 [Hashing - Easy]
+A good hash function should:
+  A) Always return 0
+  B) Be very slow
+  C) Spread keys evenly over the table
+  D) Depend on the order of insertions
+Your answer: C [test mode]
+
+Question 8 of 10 [Hashing - Medium]
+A table of size 16 has a load factor of 0.75. How many keys does it hold?
+  A) 8
+  B) 10
+  C) 12
+  D) 16
+Your answer: C [test mode]
+
+Question 9 of 10 [Hashing - Medium]
+Which collision method allows a load factor greater than 1?
+  A) Chaining
+  B) Linear probing
+  C) Quadratic probing
+  D) Double hashing
+Your answer: A [test mode]
+
+Question 10 of 10 [Hashing - Medium]
+What does rehashing mean?
+  A) Deleting all keys
+  B) Swapping two keys
+  C) Sorting the buckets
+  D) Re-inserting all keys into a larger table using the new size
+Your answer: D [test mode]
+
+=== Quiz results ===
+Q1: Correct
+Q2: Correct
+Q3: Correct
+Q4: Correct
+Q5: Correct
+Q6: Correct
+Q7: Correct
+Q8: Correct
+Q9: Correct
+Q10: Correct
+
+Correct: 10   Incorrect: 0   Score: 100.00%
+[Heap check after rebuild: VALID, size 3]
+
+=== Performance report: Data Structures ===
+Subtopic  Level   Prev C/A  Latest C/A Window  History   Priority
+----------------------------------------------------------------------
+Trees     Easy    3/3       2/2        2/2     5/5       0.00
+          Medium  1/1       2/2        2/2     3/3       0.00
+          Hard    1/1       1/1        2/2     2/2       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+Graphs    Easy    1/1       3/3        2/2     4/4       0.00
+          Medium  2/2       2/2        2/2     4/4       0.00
+          Hard    3/3       2/2        2/2     5/5       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+Hashing   Easy    2/2       2/2        2/2     4/4       0.00
+          Medium  1/1       3/3        2/2     4/4       0.00
+          Hard    3/3       2/2        2/2     5/5       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+
+=== Max Heap (size 3) ===
+Index  ID   Subtopic    Priority  Parent  Left  Right
+0      0    Trees       0.00      -       1     2
+1      1    Graphs      0.00      0       -     -
+2      2    Hashing     0.00      0       -     -
+
+Tree view:
+  Level 0: [Trees 0.00] 
+  Level 1: [Graphs 0.00] [Hashing 0.00] 
+Root (weakest subtopic): Trees
+Max-heap property holds: yes
+
+=== Main menu ===  [Topic: Data Structures]
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: Invalid input: choose a number from 0 to 7.
+Choose: Invalid input: use digits only.
+Choose: Invalid input: please type a number.
+Choose: 
+=== Performance report: Data Structures ===
+Subtopic  Level   Prev C/A  Latest C/A Window  History   Priority
+----------------------------------------------------------------------
+Trees     Easy    3/3       2/2        2/2     5/5       0.00
+          Medium  1/1       2/2        2/2     3/3       0.00
+          Hard    1/1       1/1        2/2     2/2       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+Graphs    Easy    1/1       3/3        2/2     4/4       0.00
+          Medium  2/2       2/2        2/2     4/4       0.00
+          Hard    3/3       2/2        2/2     5/5       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+Hashing   Easy    2/2       2/2        2/2     4/4       0.00
+          Medium  1/1       3/3        2/2     4/4       0.00
+          Hard    3/3       2/2        2/2     5/5       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+
+=== Main menu ===  [Topic: Data Structures]
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: 
+=== Max Heap (size 3) ===
+Index  ID   Subtopic    Priority  Parent  Left  Right
+0      0    Trees       0.00      -       1     2
+1      1    Graphs      0.00      0       -     -
+2      2    Hashing     0.00      0       -     -
+
+Tree view:
+  Level 0: [Trees 0.00] 
+  Level 1: [Graphs 0.00] [Hashing 0.00] 
+Root (weakest subtopic): Trees
+Max-heap property holds: yes
+
+=== Main menu ===  [Topic: Data Structures]
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: Practice cycle reset: 67 question(s) can be asked again. Your performance history was kept.
+
+=== Main menu ===  [Topic: Data Structures]
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: [Test mode is ON: answers are chosen automatically.]
+
+--- Adaptive quiz ---
+[Heap check after extraction: VALID, size 2]
+Next weakest subtopic: Trees (priority 0.00)
+Plan for Trees: Easy(0.00) x3, Medium(0.00) x1, Hard(0.00) x1
+[Heap check after extraction: VALID, size 1]
+Next weakest subtopic: Graphs (priority 0.00)
+Plan for Graphs: Easy(0.00) x3, Medium(0.00) x1, Hard(0.00) x1
+Adaptive quiz generated: 10 question(s) from 2 subtopic(s).
+
+Question 1 of 10 [Trees - Easy]
+What is the topmost node of a tree called?
+  A) Leaf
+  B) Root
+  C) Parent
+  D) Edge
+Your answer: B [test mode]
+
+Question 2 of 10 [Trees - Easy]
+A node with no children is called a:
+  A) Root
+  B) Internal node
+  C) Leaf
+  D) Sibling
+Your answer: C [test mode]
+
+Question 3 of 10 [Trees - Easy]
+How many children can a node of a binary tree have at most?
+  A) 2
+  B) 3
+  C) 4
+  D) Any number
+Your answer: A [test mode]
+
+Question 4 of 10 [Trees - Medium]
+What is the maximum number of nodes in a binary tree of height h (a single root has height 0)?
+  A) 2^(h+1) - 1
+  B) 2^h
+  C) 2h + 1
+  D) h^2
+Your answer: A [test mode]
+
+Question 5 of 10 [Trees - Hard]
+Keys 40, 20, 60, 10, 30, 50, 70 are inserted in this order into an empty BST. What is the preorder traversal?
+  A) 10 20 30 40 50 60 70
+  B) 40 20 60 10 30 50 70
+  C) 40 20 10 30 60 50 70
+  D) 10 30 20 50 70 60 40
+Your answer: C [test mode]
+
+Question 6 of 10 [Graphs - Easy]
+A graph is made up of:
+  A) Only nodes
+  B) Vertices and edges
+  C) Only edges
+  D) Rows and columns
+Your answer: B [test mode]
+
+Question 7 of 10 [Graphs - Easy]
+In an undirected graph, the degree of a vertex is:
+  A) The number of edges connected to it
+  B) The number of vertices in the graph
+  C) The number of cycles through it
+  D) The length of the longest path
+Your answer: A [test mode]
+
+Question 8 of 10 [Graphs - Easy]
+Which data structure does Breadth-First Search (BFS) use?
+  A) Stack
+  B) Heap
+  C) Queue
+  D) Hash table
+Your answer: C [test mode]
+
+Question 9 of 10 [Graphs - Medium]
+A connected undirected graph with V vertices is a tree exactly when it has how many edges?
+  A) V
+  B) V + 1
+  C) V - 1
+  D) V / 2
+Your answer: C [test mode]
+
+Question 10 of 10 [Graphs - Hard]
+An undirected graph has edges 0-1, 0-2, 1-3, 2-3 and 3-4. BFS starts at 0 and visits neighbours in ascending order. What is the visiting order?
+  A) 0 1 3 2 4
+  B) 0 2 1 3 4
+  C) 0 1 2 3 4
+  D) 0 3 1 2 4
+Your answer: C [test mode]
+
+=== Quiz results ===
+Q1: Correct
+Q2: Correct
+Q3: Correct
+Q4: Correct
+Q5: Correct
+Q6: Correct
+Q7: Correct
+Q8: Correct
+Q9: Correct
+Q10: Correct
+
+Correct: 10   Incorrect: 0   Score: 100.00%
+[Heap check after rebuild: VALID, size 3]
+
+=== Performance report: Data Structures ===
+Subtopic  Level   Prev C/A  Latest C/A Window  History   Priority
+----------------------------------------------------------------------
+Trees     Easy    2/2       3/3        2/2     5/5       0.00
+          Medium  2/2       1/1        2/2     3/3       0.00
+          Hard    1/1       1/1        2/2     2/2       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+Graphs    Easy    3/3       3/3        2/2     6/6       0.00
+          Medium  2/2       1/1        2/2     3/3       0.00
+          Hard    2/2       1/1        2/2     3/3       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+Hashing   Easy    2/2       2/2        2/2     4/4       0.00
+          Medium  1/1       3/3        2/2     4/4       0.00
+          Hard    3/3       2/2        2/2     5/5       0.00
+          Overall priority: 0.00
+----------------------------------------------------------------------
+
+=== Max Heap (size 3) ===
+Index  ID   Subtopic    Priority  Parent  Left  Right
+0      0    Trees       0.00      -       1     2
+1      1    Graphs      0.00      0       -     -
+2      2    Hashing     0.00      0       -     -
+
+Tree view:
+  Level 0: [Trees 0.00] 
+  Level 1: [Graphs 0.00] [Hashing 0.00] 
+Root (weakest subtopic): Trees
+Max-heap property holds: yes
+
+=== Main menu ===  [Topic: Data Structures]
+1. Continue practising
+2. Select another topic
+3. Performance report
+4. View Max Heap
+5. Reset practice cycle
+6. Test mode settings
+7. Run self-tests
+0. Exit
+Choose: Goodbye!
